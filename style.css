@@ -1,0 +1,183 @@
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #f5f5f5;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 15px 0;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+    padding-top: 70px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: x-large;
+    color: rgb(146, 3, 3);
+    text-align: center;
+    font-weight: 550;
+}
+
+
+
+
+.Section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.herocontent{
+    color: white;
+    border-radius: 20px;
+    border: 3px dashed white;
+    padding: 40px;
+    width: 40%;
+    height: 40%;
+    font-size: larger;
+}
+
+.butt{
+    background-color: tomato;
+    color: black;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.image{
+    width: 40%;
+    height: 70%;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border: 3px solid white;
+    padding: 5px;
+    margin-left: -20px;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+}
+
+.services {
+    text-align: center;
+    padding: 40px ;
+}
+
+.title {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.service-c {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service-box {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.service-box img {
+    width: 70px;
+}
+
+.service-box h2 {
+    font-size: 24px;
+}
+
+.service-box p {
+    font-size: 18px;
+    color: rgb(213, 42, 12);
+}
+
+.feature_section {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.large_card {
+grid-row: span 2;
+height: 500px;
+border-radius: 15px;
+background-image: url(https://cdn.experienceoz.com.au/assets/imgproxy/productCatalogueType/21011/image/542813.jpg?width=855&height=510&format=webp);
+background-size: cover;
+background-position: center;
+}
+
+.small_card {
+  height: 240px;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+}
+
+.tp {
+  background-image: url(https://www.businesscoachtacoma.com/wp-content/uploads/2025/07/Travel-collage.png);
+   
+}
+
+.ue {
+  background-image: url(https://deih43ym53wif.cloudfront.net/northern-lights-skagsanden-beach-lofoten-norway-shutterstock_1120772963_db36cd9e1b.jpeg);
+}
+
+.large_card, .small_card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  position: relative;
+}
+
+.large_card::before,
+.small_card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45); 
+  z-index: 1;
+}
+
+.card_content {
+  position: relative;
+  z-index: 2;
+}
+
+
+.card_content {
+  color: white;
+  font-size: large;
+  text-align: center;
+}
+
+.feet {
+  display: flex;
+  justify-content: space-between;
+}
+.box {
+  width: 30%;
+}
